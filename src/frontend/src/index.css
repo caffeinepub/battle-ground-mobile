@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+    /* Dark military theme */
+    --background: 0.12 0.008 145;
+    --foreground: 0.95 0.005 90;
+    --card: 0.16 0.012 140;
+    --card-foreground: 0.95 0.005 90;
+    --popover: 0.18 0.01 140;
+    --popover-foreground: 0.95 0.005 90;
+    --primary: 0.82 0.14 85;
+    --primary-foreground: 0.12 0.008 145;
+    --secondary: 0.22 0.015 135;
+    --secondary-foreground: 0.9 0.005 90;
+    --muted: 0.2 0.012 140;
+    --muted-foreground: 0.65 0.01 90;
+    --accent: 0.82 0.14 85;
+    --accent-foreground: 0.12 0.008 145;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.28 0.018 135;
+    --input: 0.22 0.015 135;
+    --ring: 0.82 0.14 85;
+    --chart-1: 0.82 0.14 85;
+    --chart-2: 0.6 0.15 145;
+    --chart-3: 0.7 0.12 200;
+    --chart-4: 0.75 0.18 55;
+    --chart-5: 0.65 0.2 30;
+    --sidebar: 0.14 0.01 145;
+    --sidebar-foreground: 0.95 0.005 90;
+    --sidebar-primary: 0.82 0.14 85;
+    --sidebar-primary-foreground: 0.12 0.008 145;
+    --sidebar-accent: 0.2 0.012 140;
+    --sidebar-accent-foreground: 0.9 0.005 90;
+    --sidebar-border: 0.28 0.018 135;
+    --sidebar-ring: 0.82 0.14 85;
+
+    /* BGM custom */
+    --gold: #f2c14b;
+    --bgm-dark: #0b0d10;
+    --bgm-header: #131a14;
+    --bgm-card: #1a1f1a;
+    --bgm-card2: #262c23;
+    --bgm-footer: #3c4a2e;
+    --bgm-text: #b7bdc3;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Oswald", sans-serif;
+    background-color: #0b0d10;
+    color: #b7bdc3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Oswald", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #f2f2f2;
+  }
+}
+
+@layer components {
+  .bgm-btn-gold {
+    background: #f2c14b;
+    color: #0b0d10;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+  .bgm-btn-gold:hover {
+    background: #ffd166;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(242, 193, 75, 0.4);
+  }
+  .bgm-btn-outline {
+    background: transparent;
+    color: #f2c14b;
+    font-family: "Oswald", sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.55rem 1.4rem;
+    border: 1px solid #f2c14b;
+    cursor: pointer;
+    transition: all 0.2s;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+  .bgm-btn-outline:hover {
+    background: rgba(242, 193, 75, 0.1);
+  }
+  .bgm-card {
+    background: #1a1f1a;
+    border: 1px solid #2a3125;
+    position: relative;
+  }
+  .bgm-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f2c14b, transparent);
+  }
+  .gold-text {
+    color: #f2c14b;
+  }
+  .bgm-section-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f2f2f2;
+  }
+  .bgm-section-title span {
+    color: #f2c14b;
+  }
+  .hex-logo {
+    width: 44px;
+    height: 44px;
+    background: #f2c14b;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    color: #0b0d10;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+  }
+}
